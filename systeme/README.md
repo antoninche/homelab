@@ -16,3 +16,4 @@ La configuration du système du Pi, rangée comme dans `/etc/`.
 | [`etc/issue`](etc/issue), [`etc/issue.net`](etc/issue.net) | Bannière d'avertissement |
 
 Les explications sont dans [docs/securite.md](../docs/securite.md).
+  
