@@ -6,7 +6,7 @@
 #   homelab maj       met à jour les images et applique  homelab status état des conteneurs
 set -euo pipefail
 . /etc/homelab/homelab.env
-H=/opt/homelab
+H=/opt/homelab 
 S=/etc/homelab/secrets
 STACKS="socket-proxy proxy homepage uptime-kuma portainer dozzle glances netalertx ntfy immich it-tools"
 # services démarrés à la demande par systemd (socket homelab-pdf) : créés à l'arrêt, jamais lancés par « up »
