@@ -9,7 +9,7 @@ Les changements importants, du plus récent au plus ancien.
 - Domotique : réveil lumineux les jours de cours, lumière d'accueil le soir, télécommande IKEA pour les deux lampes, « bonne nuit » sur le bouton Aqara, mode week-end qui éteint tout et arme l'alarme, annonce de la journée sur le Nest Hub (cours, météo, actualité).
 - La télé de mes parents accède à Jellyfin par Tailscale, et à rien d'autre : politique d'accès Tailscale, port 8443 dans nginx, pare-feu du Pi ([docs/reseau.md](docs/reseau.md#accès-à-distance-et-pare-feu)).
 
-## 2026-11-04
+## 2026-11-04 
 
 - Reconnexion automatique au portail captif de la résidence, vérifiée chaque minute (`homelab-portail`).
 - Essai de restauration complet le 8 de chaque mois (`homelab-onedrive essai`), avec sa sonde Uptime Kuma.
